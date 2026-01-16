@@ -5,7 +5,7 @@
 Hello, my name is Selyna Alonso. I'm a 20 year old sophomore college student pursuing a job as a software developer. My main focus is improving my programming skills through leetcode, developing object orientated projects, and self studying different areas of coding. 
 
 What I'm Working On:
-Asteroid Game (C++, SFML)
+Asteroid Game (C++, SFML), 
 Self-Studying Web Development
 
 Projects I've Completed:
